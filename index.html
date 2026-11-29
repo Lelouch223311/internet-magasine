@@ -1,0 +1,367 @@
+﻿<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f8">
+  <meta name="description" content="Ноутбуки для работы, учёбы и игр. Подбор, заявка на покупку и доставка.">
+  <title>NOTE / SHOP — ноутбуки для твоих задач</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="./noutbuk.png" type="image/x-icon">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="header"><a class="brand" href="#home"><span class="brand-mark">N<span>/</span></span><span>NOTE<span
+          class="brand-light">SHOP</span></span></a><button class="menu-toggle" aria-label="Открыть меню"
+      aria-expanded="false"><i></i><i></i></button>
+    <nav class="nav"><a href="#catalog">Каталог</a><a href="#benefits">Почему мы</a><a href="#delivery">Доставка</a><a
+        href="#contacts">Контакты</a></nav><button class="cart-button" type="button" aria-label="Корзина">Корзина <span
+        class="cart-count">0</span></button>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i> NOTE / SHOP · ТЕХНИКА ДЛЯ ТВОЕГО ТЕМПА</p>
+        <h1>РАБОТАЙ.<br>ИГРАЙ.<br><em>СОЗДАВАЙ.</em></h1>
+        <p class="hero-lead">Подобрали ноутбуки для разных задач и бюджета. Выбери свой — мы поможем с покупкой и
+          доставкой.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#catalog">Выбрать ноутбук <span>↘</span></a><a
+            class="hero-link" href="#request">Нужна помощь с выбором? <span>↗</span></a></div>
+        <div class="hero-note"><span>10 МОДЕЛЕЙ</span><i></i><span>ДЛЯ РАБОТЫ, УЧЁБЫ И ИГР</span></div>
+      </div>
+      <div class="hero-product">
+        <div class="hero-orbit orbit-a"></div>
+        <div class="hero-orbit orbit-b"></div>
+        <div class="laptop-hero">
+          <div class="hero-screen">
+            <div class="screen-top">NOTE / SHOP <span>DISPLAY 01</span></div>
+            <div class="screen-art"><span>MAKE<br>IT <em>HAPPEN.</em></span><i></i></div>
+            <div class="screen-bottom"><span>CREATIVE SERIES</span><span>01 / 10</span></div>
+          </div>
+          <div class="hero-base"></div>
+        </div><span class="hero-product-tag">ИЗБРАННАЯ МОДЕЛЬ <b>NS—01</b></span><span
+          class="hero-sticker">FIND<br>YOUR<br>FLOW</span>
+      </div>
+      <div class="hero-bottom"><span>ТЕХНИКА, КОТОРАЯ ПОДХОДИТ ТЕБЕ</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+    <div class="trustbar"><span>✓ ПОДБОР ПОД ЗАДАЧИ</span><span>✓ ПОМОЩЬ С ОФОРМЛЕНИЕМ</span><span>✓ ДОСТАВКА ПО
+        СОГЛАСОВАНИЮ</span><span>✓ КОНСУЛЬТАЦИЯ ПЕРЕД ПОКУПКОЙ</span></div>
+    <section class="catalog section" id="catalog">
+      <div class="section-top"><span class="eyebrow">01 / КАТАЛОГ</span><span class="catalog-count">10 МОДЕЛЕЙ ·
+          ДЕМО-КАТАЛОГ</span></div>
+      <div class="catalog-heading">
+        <div>
+          <h2>НАЙДИ СВОЙ<br><em>НОУТБУК.</em></h2>
+        </div>
+        <p>Для повседневных задач, творчества и игр.<br>Фильтруй каталог или сравнивай варианты.</p>
+      </div>
+      <div class="catalog-tools">
+        <div class="filters" role="group" aria-label="Фильтр ноутбуков"><button class="filter active"
+            data-filter="all">Все <span>10</span></button><button class="filter" data-filter="work">Работа и
+            учёба</button><button class="filter" data-filter="creator">Для творчества</button><button class="filter"
+            data-filter="gaming">Игровые</button></div><label class="sort-wrap">Сортировка <select id="sort-select">
+            <option value="featured">Рекомендуем</option>
+            <option value="price-up">Сначала дешевле</option>
+            <option value="price-down">Сначала дороже</option>
+          </select></label>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-category="work" data-price="69990" data-name="NOVA Air 14">
+          <div class="product-visual tone-sky"><span class="product-badge">ЛЁГКИЙ ВЫБОР</span>
+            <div class="laptop-art laptop-silver">
+              <div class="art-screen"><span>NOVA<br><b>air</b></span></div>
+              <div class="art-base"></div>
+            </div><button class="quick-add" data-product="NOVA Air 14"
+              aria-label="Добавить NOVA Air 14 в корзину">＋</button>
+          </div>
+          <div class="product-info">
+            <div class="product-meta"><span>РАБОТА · УЧЁБА</span><span>14″</span></div>
+            <h3>NOVA Air 14</h3>
+            <p>Лёгкий универсальный ноутбук для учёбы, документов и поездок.</p>
+            <div class="specs"><span>16 ГБ</span><span>512 ГБ SSD</span><span>IPS</span></div>
+            <div class="product-buy"><strong>69 990 ₽</strong><button class="request-product"
+                data-product="NOVA Air 14">Оставить заявку <span>↗</span></button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="work" data-price="84990" data-name="NOVA Pro 15">
+          <div class="product-visual tone-lilac"><span class="product-badge">ХИТ</span>
+            <div class="laptop-art laptop-graphite">
+              <div class="art-screen"><span>NOVA<br><b>pro</b></span></div>
+              <div class="art-base"></div>
+            </div><button class="quick-add" data-product="NOVA Pro 15"
+              aria-label="Добавить NOVA Pro 15 в корзину">＋</button>
+          </div>
+          <div class="product-info">
+            <div class="product-meta"><span>РАБОТА · МУЛЬТИЗАДАЧНОСТЬ</span><span>15.6″</span></div>
+            <h3>NOVA Pro 15</h3>
+            <p>Комфортный экран и запас памяти для повседневной продуктивности.</p>
+            <div class="specs"><span>16 ГБ</span><span>1 ТБ SSD</span><span>IPS</span></div>
+            <div class="product-buy"><strong>84 990 ₽</strong><button class="request-product"
+                data-product="NOVA Pro 15">Оставить заявку <span>↗</span></button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="creator" data-price="119990" data-name="PIXEL Studio 16">
+          <div class="product-visual tone-peach"><span class="product-badge">ДЛЯ КОНТЕНТА</span>
+            <div class="laptop-art laptop-dark">
+              <div class="art-screen"><span>PIXEL<br><b>studio</b></span></div>
+              <div class="art-base"></div>
+            </div><button class="quick-add" data-product="PIXEL Studio 16"
+              aria-label="Добавить PIXEL Studio 16 в корзину">＋</button>
+          </div>
+          <div class="product-info">
+            <div class="product-meta"><span>ДИЗАЙН · МОНТАЖ</span><span>16″</span></div>
+            <h3>PIXEL Studio 16</h3>
+            <p>Большой экран и производительная платформа для творческих задач.</p>
+            <div class="specs"><span>32 ГБ</span><span>1 ТБ SSD</span><span>2.5K</span></div>
+            <div class="product-buy"><strong>119 990 ₽</strong><button class="request-product"
+                data-product="PIXEL Studio 16">Оставить заявку <span>↗</span></button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="gaming" data-price="109990" data-name="VORTEX G15">
+          <div class="product-visual tone-mint"><span class="product-badge">ИГРОВОЙ</span>
+            <div class="laptop-art laptop-black">
+              <div class="art-screen"><span>VORTEX<br><b>G15</b></span></div>
+              <div class="art-base"></div>
+            </div><button class="quick-add" data-product="VORTEX G15"
+              aria-label="Добавить VORTEX G15 в корзину">＋</button>
+          </div>
+          <div class="product-info">
+            <div class="product-meta"><span>ИГРЫ · СТРИМИНГ</span><span>15.6″</span></div>
+            <h3>VORTEX G15</h3>
+            <p>Игровой ноутбук с дискретной графикой и экраном с высокой частотой.</p>
+            <div class="specs"><span>16 ГБ</span><span>1 ТБ SSD</span><span>144 Гц</span></div>
+            <div class="product-buy"><strong>109 990 ₽</strong><button class="request-product"
+                data-product="VORTEX G15">Оставить заявку <span>↗</span></button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="gaming" data-price="149990" data-name="VORTEX G17">
+          <div class="product-visual tone-blue"><span class="product-badge">БОЛЬШОЙ ЭКРАН</span>
+            <div class="laptop-art laptop-graphite">
+              <div class="art-screen"><span>VORTEX<br><b>G17</b></span></div>
+              <div class="art-base"></div>
+            </div><button class="quick-add" data-product="VORTEX G17"
+              aria-label="Добавить VORTEX G17 в корзину">＋</button>
+          </div>
+          <div class="product-info">
+            <div class="product-meta"><span>ИГРЫ · ДОМАШНИЙ СЕТАП</span><span>17.3″</span></div>
+            <h3>VORTEX G17</h3>
+            <p>Большая диагональ для игр, фильмов и удобной работы за столом.</p>
+            <div class="specs"><span>32 ГБ</span><span>1 ТБ SSD</span><span>165 Гц</span></div>
+            <div class="product-buy"><strong>149 990 ₽</strong><button class="request-product"
+                data-product="VORTEX G17">Оставить заявку <span>↗</span></button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="work" data-price="57990" data-name="NOVA Start 15">
+          <div class="product-visual tone-yellow"><span class="product-badge">ДЛЯ УЧЁБЫ</span>
+            <div class="laptop-art laptop-silver">
+              <div class="art-screen"><span>NOVA<br><b>start</b></span></div>
+              <div class="art-base"></div>
+            </div><button class="quick-add" data-product="NOVA Start 15"
+              aria-label="Добавить NOVA Start 15 в корзину">＋</button>
+          </div>
+          <div class="product-info">
+            <div class="product-meta"><span>УЧЁБА · ДОМА</span><span>15.6″</span></div>
+            <h3>NOVA Start 15</h3>
+            <p>Практичный вариант для браузера, видеосвязи и офисных приложений.</p>
+            <div class="specs"><span>8 ГБ</span><span>512 ГБ SSD</span><span>IPS</span></div>
+            <div class="product-buy"><strong>57 990 ₽</strong><button class="request-product"
+                data-product="NOVA Start 15">Оставить заявку <span>↗</span></button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="creator" data-price="134990" data-name="PIXEL Creator 14">
+          <div class="product-visual tone-rose"><span class="product-badge">ЦВЕТОТОЧНЫЙ ЭКРАН</span>
+            <div class="laptop-art laptop-silver">
+              <div class="art-screen"><span>PIXEL<br><b>create</b></span></div>
+              <div class="art-base"></div>
+            </div><button class="quick-add" data-product="PIXEL Creator 14"
+              aria-label="Добавить PIXEL Creator 14 в корзину">＋</button>
+          </div>
+          <div class="product-info">
+            <div class="product-meta"><span>ФОТО · ДИЗАЙН</span><span>14″</span></div>
+            <h3>PIXEL Creator 14</h3>
+            <p>Компактная рабочая станция для обработки изображений и графики.</p>
+            <div class="specs"><span>32 ГБ</span><span>1 ТБ SSD</span><span>OLED</span></div>
+            <div class="product-buy"><strong>134 990 ₽</strong><button class="request-product"
+                data-product="PIXEL Creator 14">Оставить заявку <span>↗</span></button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="gaming" data-price="189990" data-name="VORTEX Ultra 16">
+          <div class="product-visual tone-violet"><span class="product-badge">МАКСИМУМ МОЩНОСТИ</span>
+            <div class="laptop-art laptop-black">
+              <div class="art-screen"><span>VORTEX<br><b>ultra</b></span></div>
+              <div class="art-base"></div>
+            </div><button class="quick-add" data-product="VORTEX Ultra 16"
+              aria-label="Добавить VORTEX Ultra 16 в корзину">＋</button>
+          </div>
+          <div class="product-info">
+            <div class="product-meta"><span>ИГРЫ · ТЯЖЁЛЫЕ ЗАДАЧИ</span><span>16″</span></div>
+            <h3>VORTEX Ultra 16</h3>
+            <p>Топовая конфигурация для требовательных игр и ресурсоёмких приложений.</p>
+            <div class="specs"><span>32 ГБ</span><span>2 ТБ SSD</span><span>240 Гц</span></div>
+            <div class="product-buy"><strong>189 990 ₽</strong><button class="request-product"
+                data-product="VORTEX Ultra 16">Оставить заявку <span>↗</span></button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="work" data-price="92990" data-name="NOVA Flex 14">
+          <div class="product-visual tone-coral"><span class="product-badge">2-В-1</span>
+            <div class="laptop-art laptop-graphite">
+              <div class="art-screen"><span>NOVA<br><b>flex</b></span></div>
+              <div class="art-base"></div>
+            </div><button class="quick-add" data-product="NOVA Flex 14"
+              aria-label="Добавить NOVA Flex 14 в корзину">＋</button>
+          </div>
+          <div class="product-info">
+            <div class="product-meta"><span>РАБОТА · В ДОРОГУ</span><span>14″</span></div>
+            <h3>NOVA Flex 14</h3>
+            <p>Универсальный формат для заметок, презентаций и мобильной работы.</p>
+            <div class="specs"><span>16 ГБ</span><span>512 ГБ SSD</span><span>СЕНСОРНЫЙ</span></div>
+            <div class="product-buy"><strong>92 990 ₽</strong><button class="request-product"
+                data-product="NOVA Flex 14">Оставить заявку <span>↗</span></button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="creator" data-price="159990" data-name="PIXEL Pro 16">
+          <div class="product-visual tone-ice"><span class="product-badge">ДЛЯ ПРОФИ</span>
+            <div class="laptop-art laptop-dark">
+              <div class="art-screen"><span>PIXEL<br><b>pro 16</b></span></div>
+              <div class="art-base"></div>
+            </div><button class="quick-add" data-product="PIXEL Pro 16"
+              aria-label="Добавить PIXEL Pro 16 в корзину">＋</button>
+          </div>
+          <div class="product-info">
+            <div class="product-meta"><span>3D · ВИДЕО · КОД</span><span>16″</span></div>
+            <h3>PIXEL Pro 16</h3>
+            <p>Мощный ноутбук для сложных проектов, разработки и многозадачности.</p>
+            <div class="specs"><span>32 ГБ</span><span>2 ТБ SSD</span><span>3.2K</span></div>
+            <div class="product-buy"><strong>159 990 ₽</strong><button class="request-product"
+                data-product="PIXEL Pro 16">Оставить заявку <span>↗</span></button></div>
+          </div>
+        </article>
+      </div>
+      <p class="catalog-disclaimer">Демонстрационный каталог: названия, цены и характеристики приведены как пример и
+        требуют проверки/замены перед реальной публикацией. Не забывайте что это всего лишь сайт-пример для резюме
+        Undertaker'a.</p>
+    </section>
+    <section class="benefits section" id="benefits">
+      <div class="section-top"><span class="eyebrow">02 / ПОКУПКА БЕЗ ЛИШНИХ ВОПРОСОВ</span><span
+          class="catalog-count">ОТ ВЫБОРА ДО ДОСТАВКИ</span></div>
+      <div class="benefit-heading">
+        <h2>ПОМОЖЕМ<br><em>НА КАЖДОМ ШАГЕ.</em></h2>
+        <p>Удобный процесс покупки и понятная связь с менеджером.</p>
+      </div>
+      <div class="benefit-grid">
+        <article><span>01</span>
+          <div class="benefit-icon">⌕</div>
+          <h3>Подбор модели</h3>
+          <p>Подскажем, на какие характеристики смотреть под ваши задачи и бюджет.</p>
+        </article>
+        <article><span>02</span>
+          <div class="benefit-icon">▤</div>
+          <h3>Заявка онлайн</h3>
+          <p>Оставьте контакты и предпочтительный способ связи — менеджер уточнит детали.</p>
+        </article>
+        <article><span>03</span>
+          <div class="benefit-icon">↗</div>
+          <h3>Доставка</h3>
+          <p>Согласуем адрес, сроки, стоимость и способ получения до подтверждения заказа.</p>
+        </article>
+        <article><span>04</span>
+          <div class="benefit-icon">✓</div>
+          <h3>Проверка заказа</h3>
+          <p>Уточните комплектацию, документы и условия гарантии при оформлении.</p>
+        </article>
+      </div>
+    </section>
+    <section class="request-section section" id="request">
+      <div class="request-deco">N<span>/</span></div>
+      <div class="request-content">
+        <div class="section-top"><span class="eyebrow">03 / ЗАЯВКА НА ПОКУПКУ</span><span class="catalog-count">БЕЗ
+            ОБЯЗАТЕЛЬСТВА ПОКУПКИ</span></div>
+        <div class="request-layout">
+          <div class="request-copy">
+            <h2>ТВОЙ НОУТБУК<br><em>НАЧИНАЕТСЯ ЗДЕСЬ.</em></h2>
+            <p>Оставь заявку — уточним модель, наличие, варианты оплаты и доставку. Отправка формы демонстрационная: она
+              не передаёт данные на сервер.</p>
+            <div class="request-points"><span>✓ Уточним задачи и конфигурацию</span><span>✓ Согласуем доставку до
+                оформления</span><span>✓ Ответим на вопросы по покупке</span></div>
+          </div>
+          <form class="request-form" id="request-form"><label>Ваше имя<input name="name" autocomplete="name"
+                placeholder="Как к вам обращаться" required minlength="2"></label><label>Телефон или email<input
+                name="contact" autocomplete="email" placeholder="+7 … или name@example.com"
+                required></label><label>Интересующая модель<select name="model" id="request-model" required>
+                <option value="">Выберите ноутбук</option>
+                <option>NOVA Air 14</option>
+                <option>NOVA Pro 15</option>
+                <option>PIXEL Studio 16</option>
+                <option>VORTEX G15</option>
+                <option>VORTEX G17</option>
+                <option>NOVA Start 15</option>
+                <option>PIXEL Creator 14</option>
+                <option>VORTEX Ultra 16</option>
+                <option>NOVA Flex 14</option>
+                <option>PIXEL Pro 16</option>
+                <option>Помогите подобрать</option>
+              </select></label><label>Город / индекс доставки<input name="delivery" autocomplete="postal-code"
+                placeholder="Город или индекс"></label><label class="form-consent"><input type="checkbox"
+                required><span>Согласен(на) на обработку контактных данных для ответа на заявку.</span></label><button
+              class="button button-dark form-submit" type="submit">ОТПРАВИТЬ ЗАЯВКУ
+              <span>↗</span></button><small>Демо-форма не сохраняет и не отправляет персональные данные. Для реальных
+              заказов подключите безопасный сервер и политику конфиденциальности.</small>
+            <div class="form-message" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="faq section" id="delivery">
+      <div class="section-top"><span class="eyebrow">04 / ДОСТАВКА И ПОКУПКА</span><span class="catalog-count">ЧАСТЫЕ
+          ВОПРОСЫ</span></div>
+      <div class="faq-layout">
+        <h2>ПЕРЕД ТЕМ,<br>КАК <em>ЗАКАЗАТЬ.</em></h2>
+        <div class="faq-list">
+          <details>
+            <summary>Как выбрать ноутбук под мои задачи?<span>＋</span></summary>
+            <p>Опишите, для чего нужен ноутбук и какой бюджет рассматриваете. Для работы и учёбы важны комфортный экран,
+              память и автономность; для игр и монтажа дополнительно смотрят на видеокарту и охлаждение. Конкретную
+              конфигурацию уточняйте у продавца.</p>
+          </details>
+          <details>
+            <summary>Как оформляется доставка?<span>＋</span></summary>
+            <p>После заявки менеджер должен согласовать адрес, срок, стоимость, способ доставки и возможность проверки
+              товара при получении. Эти условия необходимо подтвердить до оплаты.</p>
+          </details>
+          <details>
+            <summary>Можно ли оставить заявку без выбранной модели?<span>＋</span></summary>
+            <p>Да. Выберите «Помогите подобрать» и укажите способ связи. В заявке можно обсудить задачи, бюджет и
+              желаемый размер экрана.</p>
+          </details>
+          <details>
+            <summary>Указанные цены и характеристики реальные?<span>＋</span></summary>
+            <p>Нет, это демонстрационные примеры для макета сайта. Перед запуском магазина замените каталог на
+              актуальные предложения и проверьте цены, характеристики, наличие, оплату, доставку и гарантийные условия.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="contact-strip" id="contacts">
+      <div><span class="eyebrow">ОСТАЛИСЬ ВОПРОСЫ?</span>
+        <h2>МЫ НА СВЯЗИ.</h2>
+      </div><a href="#request" class="button button-light">Задать вопрос <span>↗</span></a>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">N<span>/</span></span><span>NOTE<span
+          class="brand-light">SHOP</span></span></a>
+    <p>Демонстрационный шаблон интернет-магазина ноутбуков.<br>Это лишь пустышка.</p><a href="#home">НАВЕРХ ↑</a><span>©
+      <span id="year"></span> NOTE / SHOP</span>
+  </footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>
